@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Reflection Example Dynamically Create Objects and Invoke Methods", "Reflection Example Dynamically Create Objects and Invoke Methods.csproj", "{7173253B-3A3A-4B99-B5DA-45C949020332}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7173253B-3A3A-4B99-B5DA-45C949020332}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7173253B-3A3A-4B99-B5DA-45C949020332}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7173253B-3A3A-4B99-B5DA-45C949020332}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7173253B-3A3A-4B99-B5DA-45C949020332}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C0BCC8F0-10E2-4F1E-975D-6C7956A02A33}
+	EndGlobalSection
+EndGlobal

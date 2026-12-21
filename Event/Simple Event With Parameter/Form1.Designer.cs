@@ -1,0 +1,59 @@
+﻿namespace Simple_Event_With_Parameter
+{
+    partial class Form1
+    {
+        /// <summary>
+        /// Variable nécessaire au concepteur.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Nettoyage des ressources utilisées.
+        /// </summary>
+        /// <param name="disposing">true si les ressources managées doivent être supprimées ; sinon, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Code généré par le Concepteur Windows Form
+
+        /// <summary>
+        /// Méthode requise pour la prise en charge du concepteur - ne modifiez pas
+        /// le contenu de cette méthode avec l'éditeur de code.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.ctrlTempConverter1 = new Simple_Event_With_Parameter.ctrlTempConverter();
+            this.SuspendLayout();
+            // 
+            // ctrlTempConverter1
+            // 
+            this.ctrlTempConverter1.Location = new System.Drawing.Point(12, 21);
+            this.ctrlTempConverter1.Name = "ctrlTempConverter1";
+            this.ctrlTempConverter1.Size = new System.Drawing.Size(565, 183);
+            this.ctrlTempConverter1.TabIndex = 0;
+            this.ctrlTempConverter1.onConvertComplete += new System.Action<float>(this.ctrlTempConverter1_onConvertComplete);
+            // 
+            // Form1
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(545, 240);
+            this.Controls.Add(this.ctrlTempConverter1);
+            this.Name = "Form1";
+            this.Text = "Form1";
+            this.ResumeLayout(false);
+
+        }
+
+        #endregion
+
+        private ctrlTempConverter ctrlTempConverter1;
+    }
+}
+
